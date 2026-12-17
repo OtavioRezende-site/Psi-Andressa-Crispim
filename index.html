@@ -86,6 +86,12 @@ footer nav{justify-content:center;margin:20px 0;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(28px) scale(.985);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
 .card.reveal.in:nth-child(2),.card.reveal.in:nth-child(4){transform:translateY(34px)}
 @media(max-width:900px){nav a:not(.btn){display:none}.pillnav{margin:0 14px;padding:10px 10px 10px 20px}.brand{font-size:1.08rem;white-space:nowrap}.pillnav .btn{padding:11px 18px;white-space:nowrap;font-size:.9rem}.hero{padding-top:56px}.herofig video{height:300px}.cards,.faq{grid-template-columns:1fr}.card:nth-child(n){transform:none}.card.reveal.in:nth-child(n){transform:none}.sobre{grid-template-columns:1fr;gap:44px}.frame{max-width:320px;margin:0 auto}.wave{grid-template-columns:1fr;gap:44px}.wave::before{display:none}.step:nth-child(2){transform:none}.stats{grid-template-columns:1fr}.note{margin-top:64px}}
+/* correcao 17/12 noite: header pill dentro da tela no mobile */
+@media(max-width:900px){
+ .pillnav{margin:0 10px;gap:10px;padding:9px 9px 9px 16px;max-width:calc(100vw - 20px);box-sizing:border-box}
+ .brand{font-size:.98rem;min-width:0;overflow:hidden;text-overflow:ellipsis}
+ .pillnav .btn{padding:10px 13px;font-size:.8rem;flex-shrink:0}
+}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
